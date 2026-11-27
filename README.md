@@ -8,6 +8,7 @@ I hold a master's degree and I'm a PhD candidate in Production and Systems Engin
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-rafaelauto-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafaelauto/)
 [![E-mail](https://img.shields.io/badge/E--mail-rafauto%40outlook.com-0078D4?logo=microsoftoutlook&logoColor=white)](mailto:rafauto@outlook.com)
+[![Portfolio](https://rafauto.github.io/)
 
 ---
 
